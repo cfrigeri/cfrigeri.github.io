@@ -11,6 +11,8 @@ export const ETIQUETAS = [
   'desarrollo',
   "gobernanza", 
   "automatizacion",
+  "ia-agentica", 
+  "human-in-the-loop"
 ] as const;
 
 export type Etiqueta = (typeof ETIQUETAS)[number];
